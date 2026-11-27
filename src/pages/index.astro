@@ -1,16 +1,30 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="ELONG Outdoor - Archery Manufacturer">
+
+  <!-- 顶部欢迎区 -->
+  <section style="padding: 18px 0 28px;">
+    <h1 style="font-size: 34px; font-weight: 700; margin: 0 0 12px;">Welcome to ELONG Outdoor</h1>
+    <p style="color: #4b5563; font-size: 15px; margin: 0;">
+      Professional archery equipment supplier for global dealers & archery clubs.
+    </p>
+  </section>
+
+  <!-- 黄色高亮区：参考图的视觉核心 -->
+  <section style="background: #facc15; border-radius: 14px; margin: 40px 0; padding: 44px 48px; display: flex; justify-content: space-between; align-items: center; gap: 40px;">
+    <div>
+      <div style="font-size: 13px; font-weight: 600; margin-bottom: 10px;">Global Archery Partner</div>
+      <h2 style="font-size: 26px; font-weight: 700; margin: 0 0 10px;">Reliable Bows, Arrows & Accessories</h2>
+      <p style="font-size: 14px; color: #374151; max-width: 640px; margin: 0;">
+        We support dealers, clubs and distributors with stable quality, competitive pricing and flexible OEM options.
+      </p>
+    </div>
+    <a href="/products" style="background: #111827; color: #ffffff; padding: 14px 22px; border-radius: 10px; font-size: 14px; font-weight: 600; white-space: nowrap;">
+      View Products
+    </a>
+  </section>
+
+</BaseLayout>
+
